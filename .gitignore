@@ -1,0 +1,78 @@
+# ===== 本地环境与凭据（绝不入库） =====
+local.properties
+*.keystore
+*.jks
+
+# ===== Gradle / Android 构建产物与缓存 =====
+.gradle/
+.kotlin/
+build/
+**/build/
+!algo/build.js
+*.iml
+.idea/
+captures/
+.cxx/
+
+# ===== 临时截图 / 日志 / IDE 预览 =====
+preview-*.png
+preview-*.miora
+*.log
+hs_err_pid*.log
+replay_pid*.log
+__pycache__/
+*.pyc
+
+# ===== 内部工作区资料（不进入源码仓库） =====
+/.workbuddy/
+/.zigcache/
+/AGENTS.md
+/docs/
+/占位功能风险清单.md
+/git备份-2026-12-15/
+/git澶囦唤-2026-12-15/
+/历史脚本/
+/fw/
+/fwtest/
+/palmdata/
+/hal/
+/src/
+/shim/
+/kotest/
+/module/
+/dev2/
+/tools/
+/toolchain/
+/目录说明.md
+/待清理清单-*.md
+/阅读交接文档并了解项目.miora
+
+# ===== 历史模块安装包 / 逆向结果（Release 附件另行发布） =====
+/HyperPadTouch-*.zip
+/HyperPalm-*.zip
+/cal_result*.txt
+/lin_result.txt
+/lin2_result.txt
+/_usbdev.txt
+
+# ===== 根目录残留的旧一次性脚本（已归档至 历史脚本/） =====
+/analyze.js
+/blobs_offline.py
+/diffmap.js
+/dump.sh
+/evbuf_watch.py
+/frame_capture.py
+/irq_palm.py
+/kprobe_setup.sh
+/list_dev.py
+/parse_vbmeta.py
+/probe_proxy.js
+/raw_capture.py
+/scan_hashtree.py
+/timeline.js
+
+# ===== 暂不上传：HAL 补丁产物、技术文档、旧 README（后续单独整理） =====
+/技术总览-旧README.md
+/release-artifacts/
+/交接文档-*.md
+/小米Pad8-*.md

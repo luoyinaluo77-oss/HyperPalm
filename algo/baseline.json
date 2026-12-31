@@ -1,0 +1,448 @@
+{
+  "version": 1,
+  "synthetic": {
+    "passed": 55,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "casualC": {
+    "passed": 31,
+    "failed": 0,
+    "exitCode": 0
+  },
+  "datasets": {
+    "palmdata/r45_palmret0_ev.txt": {
+      "frames": 849,
+      "framesWithTouch": 845,
+      "totals": {
+        "active": 1187,
+        "emitted": 351,
+        "withheld": 4,
+        "dropped": 832
+      },
+      "reasons": {
+        "palm-area": 832
+      },
+      "trackCount": 5,
+      "trackSignature": "61cef7e243c951f3",
+      "labeled": true,
+      "pen": {
+        "active": 342,
+        "emitted": 342,
+        "withheld": 0,
+        "dropped": 0
+      },
+      "palm": {
+        "active": 832,
+        "emitted": 0,
+        "withheld": 0,
+        "dropped": 832
+      },
+      "finger": {
+        "active": 13,
+        "emitted": 9,
+        "withheld": 4,
+        "dropped": 0
+      },
+      "leakedPalmFrames": 0,
+      "missedPenFrames": 0,
+      "ghostDrops": 0
+    },
+    "palmdata/r46_after_reboot_confirm_ev.txt": {
+      "frames": 441,
+      "framesWithTouch": 437,
+      "totals": {
+        "active": 915,
+        "emitted": 361,
+        "withheld": 1,
+        "dropped": 553
+      },
+      "reasons": {
+        "palm-area": 547,
+        "palm-core": 4,
+        "palm-precursor": 2
+      },
+      "trackCount": 17,
+      "trackSignature": "79293913b3e3378b",
+      "labeled": true,
+      "pen": {
+        "active": 351,
+        "emitted": 351,
+        "withheld": 0,
+        "dropped": 0
+      },
+      "palm": {
+        "active": 554,
+        "emitted": 0,
+        "withheld": 1,
+        "dropped": 553
+      },
+      "finger": {
+        "active": 10,
+        "emitted": 10,
+        "withheld": 0,
+        "dropped": 0
+      },
+      "leakedPalmFrames": 0,
+      "missedPenFrames": 0,
+      "ghostDrops": 0
+    },
+    "palmdata/s2a_in.txt": {
+      "frames": 10833,
+      "framesWithTouch": 10746,
+      "totals": {
+        "active": 18744,
+        "emitted": 5965,
+        "withheld": 40,
+        "dropped": 12739
+      },
+      "reasons": {
+        "palm-area": 12439,
+        "palm-fringe": 154,
+        "palm-core": 62,
+        "palm-precursor": 27,
+        "pen-exclusive": 57
+      },
+      "trackCount": 600,
+      "trackSignature": "4a22542628524aad",
+      "labeled": false
+    },
+    "palmdata/s2b_in.txt": {
+      "frames": 5437,
+      "framesWithTouch": 5413,
+      "totals": {
+        "active": 9599,
+        "emitted": 3112,
+        "withheld": 11,
+        "dropped": 6476
+      },
+      "reasons": {
+        "palm-area": 6233,
+        "pen-exclusive": 79,
+        "palm-precursor": 22,
+        "palm-core": 55,
+        "palm-fringe": 87
+      },
+      "trackCount": 285,
+      "trackSignature": "14c4706d18066512",
+      "labeled": false
+    },
+    "palmdata/s2c_in.txt": {
+      "frames": 2482,
+      "framesWithTouch": 2474,
+      "totals": {
+        "active": 4282,
+        "emitted": 1404,
+        "withheld": 4,
+        "dropped": 2874
+      },
+      "reasons": {
+        "palm-area": 2767,
+        "pen-exclusive": 19,
+        "palm-fringe": 75,
+        "palm-core": 13
+      },
+      "trackCount": 120,
+      "trackSignature": "ef025c2d31b00540",
+      "labeled": false
+    },
+    "palmdata/s2d_in.txt": {
+      "frames": 10717,
+      "framesWithTouch": 10672,
+      "totals": {
+        "active": 18488,
+        "emitted": 6916,
+        "withheld": 20,
+        "dropped": 11552
+      },
+      "reasons": {
+        "palm-area": 11188,
+        "palm-fringe": 180,
+        "palm-core": 136,
+        "palm-precursor": 38,
+        "pen-exclusive": 10
+      },
+      "trackCount": 576,
+      "trackSignature": "f6e14ba50848343a",
+      "labeled": false
+    },
+    "palmdata/s2e_in.txt": {
+      "frames": 7393,
+      "framesWithTouch": 7355,
+      "totals": {
+        "active": 14913,
+        "emitted": 4441,
+        "withheld": 7,
+        "dropped": 10465
+      },
+      "reasons": {
+        "palm-area": 9994,
+        "palm-core": 229,
+        "palm-precursor": 30,
+        "palm-fringe": 192,
+        "pen-exclusive": 20
+      },
+      "trackCount": 457,
+      "trackSignature": "873b0e218e21d3b1",
+      "labeled": false
+    },
+    "palmdata/s2f_in.txt": {
+      "frames": 1212,
+      "framesWithTouch": 1192,
+      "totals": {
+        "active": 2429,
+        "emitted": 736,
+        "withheld": 6,
+        "dropped": 1687
+      },
+      "reasons": {
+        "palm-area": 1612,
+        "palm-core": 39,
+        "palm-precursor": 10,
+        "palm-fringe": 22,
+        "pen-exclusive": 4
+      },
+      "trackCount": 103,
+      "trackSignature": "c804b33c0e38f2ce",
+      "labeled": false
+    },
+    "palmdata/s2g_in.txt": {
+      "frames": 4898,
+      "framesWithTouch": 4844,
+      "totals": {
+        "active": 8618,
+        "emitted": 3025,
+        "withheld": 11,
+        "dropped": 5582
+      },
+      "reasons": {
+        "palm-area": 5405,
+        "palm-core": 54,
+        "palm-fringe": 39,
+        "palm-precursor": 45,
+        "pen-exclusive": 39
+      },
+      "trackCount": 373,
+      "trackSignature": "090a81988fde2eed",
+      "labeled": false
+    },
+    "palmdata/s2h_in.txt": {
+      "frames": 8319,
+      "framesWithTouch": 8274,
+      "totals": {
+        "active": 14625,
+        "emitted": 4627,
+        "withheld": 17,
+        "dropped": 9981
+      },
+      "reasons": {
+        "palm-area": 9636,
+        "palm-fringe": 138,
+        "palm-core": 158,
+        "pen-exclusive": 30,
+        "palm-precursor": 19
+      },
+      "trackCount": 481,
+      "trackSignature": "f99a0f5ac5eef1f3",
+      "labeled": false
+    },
+    "@datatemp/stroke_1217/raw.evrec": {
+      "frames": 7486,
+      "framesWithTouch": 7454,
+      "totals": {
+        "active": 13107,
+        "emitted": 4798,
+        "withheld": 31,
+        "dropped": 8278
+      },
+      "reasons": {
+        "palm-area": 7681,
+        "palm-fringe": 258,
+        "pen-exclusive": 71,
+        "palm-core": 219,
+        "palm-precursor": 40,
+        "ghost": 9
+      },
+      "trackCount": 436,
+      "trackSignature": "545b773f876fa34a",
+      "labeled": false
+    },
+    "@datatemp/stroke_1217_postfix/raw.evrec": {
+      "frames": 13886,
+      "framesWithTouch": 13829,
+      "totals": {
+        "active": 24619,
+        "emitted": 7890,
+        "withheld": 36,
+        "dropped": 16693
+      },
+      "reasons": {
+        "palm-area": 15773,
+        "pen-exclusive": 52,
+        "palm-fringe": 467,
+        "palm-core": 349,
+        "palm-precursor": 52
+      },
+      "trackCount": 606,
+      "trackSignature": "a7a992be898f1d88",
+      "labeled": false
+    }
+  },
+  "edgeDatasets": {
+    "@edge/stroke_1218_edge_single/raw.evrec": {
+      "frames": 923,
+      "framesWithTouch": 916,
+      "totals": {
+        "active": 1565,
+        "emitted": 596,
+        "withheld": 6,
+        "dropped": 963
+      },
+      "reasons": {
+        "palm-fringe": 23,
+        "palm-area": 801,
+        "palm-core": 30,
+        "palm-precursor": 27,
+        "edge-rest": 82
+      },
+      "trackCount": 43,
+      "trackSignature": "05fcf87172f6a3ee",
+      "labeled": false
+    },
+    "@edge/stroke_1218_edge_knuckle/raw.evrec": {
+      "frames": 1067,
+      "framesWithTouch": 1054,
+      "totals": {
+        "active": 1882,
+        "emitted": 846,
+        "withheld": 6,
+        "dropped": 1030
+      },
+      "reasons": {
+        "palm-area": 861,
+        "palm-core": 65,
+        "palm-precursor": 44,
+        "palm-fringe": 60
+      },
+      "trackCount": 45,
+      "trackSignature": "6beb9023636a5132",
+      "labeled": false
+    },
+    "@edge/stroke_1218_edge_thumb2/raw.evrec": {
+      "frames": 1691,
+      "framesWithTouch": 1671,
+      "totals": {
+        "active": 2767,
+        "emitted": 1002,
+        "withheld": 12,
+        "dropped": 1753
+      },
+      "reasons": {
+        "palm-area": 1686,
+        "edge-rest": 30,
+        "palm-core": 35,
+        "palm-fringe": 2
+      },
+      "trackCount": 41,
+      "trackSignature": "42a074966b34eb1c",
+      "labeled": false
+    }
+  },
+  "cConsistency": {
+    "palmdata/r45_palmret0_ev.txt": {
+      "exitCode": 0,
+      "byLabel": {
+        "pen": {
+          "active": 342,
+          "emitted": 342,
+          "withheld": 0,
+          "dropped": 0
+        },
+        "palm": {
+          "active": 832,
+          "emitted": 0,
+          "withheld": 0,
+          "dropped": 832
+        },
+        "finger": {
+          "active": 13,
+          "emitted": 9,
+          "withheld": 4,
+          "dropped": 0
+        }
+      },
+      "frames": 849,
+      "framesWithTouch": 845
+    },
+    "palmdata/r46_after_reboot_confirm_ev.txt": {
+      "exitCode": 0,
+      "byLabel": {
+        "pen": {
+          "active": 351,
+          "emitted": 351,
+          "withheld": 0,
+          "dropped": 0
+        },
+        "palm": {
+          "active": 554,
+          "emitted": 0,
+          "withheld": 1,
+          "dropped": 553
+        },
+        "finger": {
+          "active": 10,
+          "emitted": 10,
+          "withheld": 0,
+          "dropped": 0
+        }
+      },
+      "frames": 441,
+      "framesWithTouch": 437
+    }
+  },
+  "cEdgeConsistency": {
+    "entries": {
+      "@edge/stroke_1218_edge_single/raw.evrec": {
+        "exitCode": 0,
+        "byLabel": {
+          "unknown": {
+            "active": 1565,
+            "emitted": 596,
+            "withheld": 6,
+            "dropped": 963
+          }
+        },
+        "frames": 923,
+        "framesWithTouch": 916
+      },
+      "@edge/stroke_1218_edge_knuckle/raw.evrec": {
+        "exitCode": 0,
+        "byLabel": {
+          "unknown": {
+            "active": 1882,
+            "emitted": 846,
+            "withheld": 6,
+            "dropped": 1030
+          }
+        },
+        "frames": 1067,
+        "framesWithTouch": 1054
+      },
+      "@edge/stroke_1218_edge_thumb2/raw.evrec": {
+        "exitCode": 0,
+        "byLabel": {
+          "unknown": {
+            "active": 2767,
+            "emitted": 1002,
+            "withheld": 12,
+            "dropped": 1753
+          }
+        },
+        "frames": 1691,
+        "framesWithTouch": 1671
+      }
+    },
+    "skipped": false
+  },
+  "missingExternal": []
+}

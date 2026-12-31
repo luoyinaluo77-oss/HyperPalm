@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 倾斜 45° 的手写笔（笔杆与笔尖分体纯白路径） -->
+    <group
+        android:translateX="50.94"
+        android:translateY="50.94"
+        android:rotation="-45">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M-2.09,-4.92 L18.94,-4.92 A4.92,4.92 0 1,1 18.94,4.92 L-2.09,4.92 Z" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M-4.47,-4.92 L-4.47,4.92 L-14.36,1.15 A1.15,1.15 0 0,1 -14.36,-1.15 Z" />
+    </group>
+
+    <!-- 底部书写弧线（与原图精确取色 #AFC2DE） -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFAFC2DE"
+        android:strokeWidth="5.0"
+        android:strokeLineCap="round"
+        android:pathData="M30.8,72.0 C44.5,71.0 56.5,67.2 76.0,69.2" />
+</vector>

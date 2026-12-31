@@ -1,0 +1,11 @@
+.gradle/
+local.properties
+*.iml
+.idea/
+build/
+app/build/
+.kotlin/
+preview-*
+replay_pid*.log
+hs_err_pid*.log
+*.log

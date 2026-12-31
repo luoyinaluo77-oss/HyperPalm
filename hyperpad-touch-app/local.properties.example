@@ -1,0 +1,9 @@
+# 复制为 local.properties 后按本机环境填写；local.properties 已在 .gitignore 中忽略，切勿提交。
+# Android SDK 路径（必填）
+sdk.dir=/path/to/Android/Sdk
+
+# 可选：Release 签名凭据；四项不齐时回退使用 AGP 默认 debug key
+# signing.storeFile=/path/to/your.keystore
+# signing.storePassword=
+# signing.keyAlias=
+# signing.keyPassword=

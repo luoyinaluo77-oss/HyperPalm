@@ -1,0 +1,5 @@
+# HyperPadTouch：放行 ksu 域（模块脚本 / palmd）创建并写入 uinput 虚拟触控设备。
+allow ksu input_device chr_file { open read write ioctl getattr };
+allow ksu uinput_device chr_file { open read write ioctl getattr };
+allow ksu uhid_device chr_file { open read write ioctl getattr };
+allow ksu input_device dir { search read open getattr };

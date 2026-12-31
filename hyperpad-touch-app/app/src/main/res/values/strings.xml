@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HyperPalm</string>
+    <string name="action_restart">重启服务</string>
+
+    <!-- 状态卡 -->
+    <string name="status_title_checking">正在检测…</string>
+    <string name="status_title_no_root">未获取 Root</string>
+    <string name="status_title_no_module">模块未安装</string>
+    <string name="status_title_paused">已停用</string>
+    <string name="status_title_unsupported">系统版本暂不支持</string>
+    <string name="status_title_degraded">服务未就绪</string>
+    <string name="status_title_ready">运行中</string>
+
+    <string name="status_version_fmt">HyperPalm · %1$s</string>
+
+    <string name="status_detail_checking">正在读取 KernelSU 与模块状态…</string>
+    <string name="status_detail_no_root">未获得 Root 权限\n请确认 KernelSU 已授权本应用</string>
+    <string name="status_detail_no_module_fmt">Root 已就绪 · 未检测到 KSU 模块\nHAL 补丁 %1$s · 过滤服务 %2$s</string>
+    <string name="status_detail_paused">KSU 模块已停用，HyperPalm 已暂停</string>
+    <string name="status_detail_unsupported">当前原厂触控库版本不在适配列表，已保持原厂触控</string>
+    <string name="status_detail_degraded_fmt">KSU 模块已安装 · 服务异常\nHAL 补丁 %1$s · 过滤服务 %2$s</string>
+    <string name="status_detail_ready">HAL 补丁已生效 · 过滤服务运行中</string>
+    <string name="status_hint_refresh">点击卡片刷新状态</string>
+
+    <!-- 分组标题 -->
+    <string name="section_behavior">行为</string>
+    <string name="section_appearance">外观</string>
+    <string name="section_developer">开发者</string>
+    <string name="section_module_info">模块信息</string>
+    <string name="section_device">设备信息</string>
+
+    <!-- 快捷开关 -->
+    <string name="service_switch_title">过滤服务</string>
+    <string name="service_switch_checking">正在检测…</string>
+    <string name="service_switch_no_root">需要 Root 权限</string>
+    <string name="service_switch_no_module">KSU 模块未安装</string>
+    <string name="service_switch_unsupported">当前系统版本暂不支持</string>
+    <string name="service_switch_working">正在切换…</string>
+    <string name="service_switch_on">已开启 · 关闭将停止服务并恢复原厂触控</string>
+    <string name="service_switch_off">已关闭 · 打开将启用 HAL 补丁并启动服务</string>
+    <string name="service_switch_degraded">服务未运行 · 打开将重新挂载并启动</string>
+
+    <string name="toast_service_enabled">服务已开启</string>
+    <string name="toast_service_disabled">服务已关闭，已恢复原厂触控</string>
+    <string name="toast_service_failed">切换失败，请查看模块日志</string>
+
+    <!-- 过滤模式与笔尖灵敏度增强 -->
+    <string name="filter_mode_title">过滤模式</string>
+    <string name="filter_mode_rule">规则过滤</string>
+    <string name="filter_mode_rule_summary">基于触控规则拦截手掌与指关节误触</string>
+    <string name="lockdis_title">笔尖灵敏度增强</string>
+    <string name="lockdis_on_summary">已将起笔锁距压至 3 px，消除慢移起笔突跃</string>
+    <string name="lockdis_off_summary">降低原厂起笔锁距，改善写小字与慢移跟手性</string>
+    <string name="toast_lockdis_enabled">已开启笔尖灵敏度增强</string>
+    <string name="toast_lockdis_disabled">已关闭笔尖灵敏度增强</string>
+    <string name="toast_lockdis_failed">切换失败，请查看模块日志</string>
+
+    <!-- 主题模式 -->
+    <string name="theme_mode_title">主题模式</string>
+    <string name="theme_mode_system">跟随系统</string>
+    <string name="theme_mode_light">日间</string>
+    <string name="theme_mode_dark">夜间</string>
+
+    <!-- 重启服务菜单 -->
+    <string name="restart_option_all_title">全部重启</string>
+    <string name="restart_option_all_desc">过滤进程 + HAL 触控服务</string>
+    <string name="restart_option_palmd_title">仅重启过滤进程</string>
+    <string name="restart_option_palmd_desc">重启 palmd，不重启触控服务</string>
+    <string name="restart_option_hal_title">仅重启 HAL 触控服务</string>
+    <string name="restart_option_hal_desc">重新挂载补丁库并重启 HAL</string>
+    <string name="restart_sheet_disabled">过滤服务当前已关闭，请先开启后再重启</string>
+    <string name="restart_button_running">正在重启…</string>
+    <string name="toast_restart_all">过滤服务已重启</string>
+    <string name="toast_restart_palmd">过滤进程已重启</string>
+    <string name="toast_restart_hal">HAL 触控服务已重启</string>
+    <string name="toast_restart_failed">重启失败，请查看模块日志</string>
+
+    <!-- 全局生效 / 作用域 -->
+    <string name="scope_global_title">全局生效</string>
+    <string name="scope_global_on_summary">所有应用均使用完整规则模式，下方单独配置暂不生效</string>
+    <string name="scope_title">作用域</string>
+    <string name="scope_search_hint">搜索应用名称或包名</string>
+    <string name="scope_recommended">推荐应用</string>
+    <string name="scope_open_app">进入应用设置</string>
+    <string name="scope_menu_adjust">批量调整</string>
+    <string name="scope_menu_type_filter">应用类型筛选</string>
+    <string name="scope_adjust_all_casual">将非作用域应用更改为宽松过滤模式</string>
+    <string name="scope_adjust_all_stock">将非作用域应用更改为原生触控模式</string>
+    <string name="scope_filter_system">系统应用</string>
+    <string name="scope_filter_user">用户应用</string>
+    <string name="scope_no_type_selected">未选择要显示的应用类型</string>
+    <string name="scope_bulk_confirm_title">调整全部非作用域应用</string>
+    <string name="scope_bulk_stock_message">将所有非作用域应用（含系统应用）设为「原生触控模式」。\n切入这些应用时会重启触控服务，可能短暂断触 1～2 秒。</string>
+    <string name="scope_bulk_casual_message">将所有非作用域应用（含系统应用）设为「宽松过滤模式」。\n切应用自动放宽过滤行为，尽量减少日常操作与游戏误判。</string>
+    <string name="scope_bulk_stock_confirm">确认</string>
+    <string name="scope_bulk_casual_confirm">确认</string>
+    <string name="scope_bulk_stock_done">已将 %1$d 个非作用域应用设为原生触控模式</string>
+    <string name="scope_bulk_casual_done">已将 %1$d 个非作用域应用设为宽松过滤模式</string>
+    <string name="scope_bulk_none">没有可调整的非作用域应用</string>
+    <string name="scope_state_enabled">完整规则模式</string>
+    <string name="scope_state_casual">宽松过滤模式</string>
+    <string name="scope_state_stock">原生触控模式</string>
+    <string name="scope_empty">未找到应用</string>
+    <string name="scope_loading">正在加载应用列表…</string>
+    <string name="scope_pull_refresh_hint">新安装了应用？下拉刷新应用列表</string>
+    <string name="scope_behavior_group">行为</string>
+    <string name="scope_scope_behavior_title">作用域行为</string>
+    <string name="scope_fallback_title">非作用域行为</string>
+    <string name="scope_fallback_casual">宽松过滤模式</string>
+    <string name="scope_fallback_stock">原生触控模式</string>
+    <string name="scope_hint">启用「作用域行为」：挂载完整规则过滤管线（含掌压抑制与笔画保护），适用于书写与绘图场景。\n关闭后按所选「非作用域模式」生效：\n宽松过滤模式：保持触控补丁常驻，切换应用时无需重载服务；重新调整过滤行为，尽量降低日常与游戏误判。\n原生触控模式：卸载触控补丁并回退至系统原生触控链路，应用切换时触发服务重启，存在 1～2 秒断触窗口。</string>
+    <string name="stock_confirm_title">切换为原生触控模式</string>
+    <string name="stock_confirm_message">将此应用设为「原生触控模式」。\n切入该应用时会重启触控服务，可能短暂断触 1～2 秒。</string>
+    <string name="stock_confirm_ok">确认</string>
+    <string name="stock_confirm_cancel">取消</string>
+    <string name="toast_scope_save_failed">作用域配置保存失败</string>
+
+    <!-- 开发者选项 -->
+    <string name="dev_entry_title">开发者选项</string>
+    <string name="dev_entry_summary">日志开关与规则权重调参（实验功能）</string>
+    <string name="dev_title">开发者选项</string>
+    <string name="dev_preview_notices">预览协议与声明</string>
+    <string name="dev_section_logs">日志（默认关闭）</string>
+    <string name="dev_log_work_title">工作日志</string>
+    <string name="dev_log_work_summary">记录模块加载、HAL 挂载、服务启停与看门狗事件，用于确认模块是否生效</string>
+    <string name="dev_log_stroke_title">笔迹日志</string>
+    <string name="dev_log_stroke_summary">记录原始触摸事件与过滤判定，用于排查漂移、断触、误过滤；开启/关闭会重启过滤进程</string>
+    <string name="dev_log_hint">工作日志位于 /data/adb/hyperpad_touch/log/；笔迹日志位于 log/stroke/（raw.evrec 与 decision.log，保留上一份）。默认不记录任何日志。</string>
+    <string name="dev_toast_log_saved">日志设置已保存</string>
+    <string name="dev_toast_stroke_applied">笔迹日志设置已保存，过滤进程已重启</string>
+    <string name="dev_section_weights">自定义权重（实验）</string>
+    <string name="dev_weights_hint">修改后写入 algo.conf 并通知 palmd 重新加载（触控抬起后生效）；异常值会被自动限制在安全范围内。</string>
+    <string name="dev_param_zone_r_min">手掌权重场半径下限</string>
+    <string name="dev_param_zone_r_max">手掌权重场半径上限</string>
+    <string name="dev_param_w_fringe">边缘抑制权重阈值</string>
+    <string name="dev_param_w_core">核心抑制权重阈值</string>
+    <string name="dev_param_decay">权重衰减时间</string>
+    <string name="dev_param_hold">掌模式保持时间</string>
+    <string name="dev_param_edge_band">边缘手势带宽</string>
+    <string name="dev_save_apply">保存并应用</string>
+    <string name="dev_reset_defaults">恢复默认</string>
+    <string name="dev_reset_confirm_title">恢复默认权重</string>
+    <string name="dev_reset_confirm_ok">恢复默认</string>
+    <string name="dev_reset_confirm_cancel">取消</string>
+    <string name="dev_toast_saved">权重已保存并应用</string>
+    <string name="dev_toast_reset">已恢复默认权重</string>
+    <string name="dev_toast_failed">操作失败，请确认 Root 与模块状态</string>
+
+    <!-- 顶部导航与关于页 -->
+    <string name="tab_home">主页</string>
+    <string name="tab_scope">作用域</string>
+    <string name="tab_about">关于</string>
+    <string name="nav_style_title">导航样式</string>
+    <string name="nav_style_standard">标准底栏</string>
+    <string name="nav_style_floating">悬浮底栏</string>
+    <string name="about_row_module_version">模块版本</string>
+    <string name="about_row_app_version">应用版本</string>
+    <string name="about_placeholder">—</string>
+    <string name="about_github_title">GitHub</string>
+    <string name="about_github_link">https://github.com/luoyinaluo77-oss/HyperPalm</string>
+    <string name="about_third_party_licenses">第三方许可</string>
+    <string name="about_open_link_failed">无法打开链接</string>
+
+    <!-- 使用与声明 / 首次启动共用文案 -->
+    <string name="disclaimer_title">使用与声明</string>
+    <string name="disclaimer_entry_summary">查看使用须知</string>
+    <string name="agreement_checkbox">我已阅读使用须知与免责声明，自愿同意相关条款</string>
+    <string name="disclaimer_confirm">同意并继续</string>
+    <string name="disclaimer_cancel">不同意</string>
+
+    <string name="terms_section_grounding">接地与防断触</string>
+    <string name="terms_grounding_intro">用普通电容笔写字时，平板必须接地，或皮肤能碰到金属机身，否则手掌压屏会断触甚至完全写不出字。满足以下任一条即可正常使用：</string>
+    <string name="terms_grounding_1_title">1. 插线使用</string>
+    <string name="terms_grounding_1_body">连接电脑 USB 或插墙充电器时无需碰边框，戴任意保护壳均可直接写（未插插座的充电宝不算接地，仍会断触）。</string>
+    <string name="terms_grounding_2_title">2. 裸机 / 露边框磁吸壳</string>
+    <string name="terms_grounding_2_body">拔电写字时，左手扶住金属边框，或右手腕自然贴靠金属边框即可。</string>
+    <string name="terms_grounding_3_title">3. 全包塑料 / 硅胶壳</string>
+    <string name="terms_grounding_3_body">全包壳会彻底隔绝金属机身，拔电直接写必然断触。需剪一条 3～5 mm 宽的黑色导电布胶带（试效果也可用锡纸条），一端压在壳内金属中框上，另一端绕到壳外手腕或左手自然能碰到的位置。</string>
+    <string name="terms_grounding_4_title">4. 导电桌垫</string>
+    <string name="terms_grounding_4_body">将平板放在金属桌面或防静电桌垫上，写字时小臂自然压在垫子上导通（壳太厚时效果会打折扣）。</string>
+
+    <string name="terms_section_disclaimer">免责与恢复</string>
+    <string name="terms_disclaimer_body">HyperPalm 仅适用于已获取 Root（KernelSU / SukiSU）权限的设备。本模块涉及修改系统底层触控组件，即便正常加载运行，仍可能出现断触、触控延迟或短暂失灵等异常；未适配机型部分功能可能无法正常工作。启用前请确认了解风险及恢复方式，因使用本模块导致的设备异常或数据损失，开发者不承担相关责任。</string>
+    <string name="terms_recovery_body">如遇触控无响应或误触异常，请重启设备并禁用本模块；也可连接电脑执行以下命令快速停用并恢复原厂触控：</string>
+    <string name="disclaimer_emergency_copy_title">点击复制应急停用命令</string>
+    <string name="disclaimer_emergency_cmd">adb shell su -c "sh /data/adb/modules/hyperpad_touch/scripts/force_off.sh"</string>
+    <string name="disclaimer_emergency_copied">已复制应急停用命令</string>
+
+    <string name="terms_section_faq">常见问题</string>
+    <string name="terms_faq_1_q">Q：为什么不插电、戴着全包壳写字经常断触甚至写不出来，插上电脑或摸一下边框立刻就好了？</string>
+    <string name="terms_faq_1_a">普通电容笔靠“人体 → 平板金属机身”形成回流才能被屏幕识别。拔线又套绝缘壳时，机身完全悬空，手掌一压信号就会被拉平，连触控芯片自己都读不到笔尖。</string>
+    <string name="terms_faq_2_q">Q：这是模块的 Bug 吗？后面更新能修好吗？</string>
+    <string name="terms_faq_2_a">不是 Bug，软件也修不了。浮空断触时底层传感器上报的本身就是空数据，软件层没有可处理的信息。</string>
+    <string name="terms_faq_3_q">Q：为什么官方触控笔（或 iPad 平替笔）戴厚壳也不怕？</string>
+    <string name="terms_faq_3_a">它们内置协议芯片，靠笔尖主动向屏幕发射编码信号，走硬件独立通道，不依赖机身接地；普通电容笔只能走普通手指通道，绕不开这一物理限制。</string>
+
+    <!-- 第三方许可二级页 -->
+    <string name="third_party_section_libraries">开源组件</string>
+    <string name="third_party_miuix_name">Miuix</string>
+    <string name="third_party_miuix_license">Apache-2.0</string>
+    <string name="third_party_miuix_desc">适用于 Compose Multiplatform 的 HyperOS 风格 UI 组件库</string>
+    <string name="third_party_miuix_url">https://github.com/compose-miuix-ui/miuix</string>
+
+    <string name="third_party_section_references">参考致谢</string>
+    <string name="third_party_mumu_name">mumu-notes (PalmGuard)</string>
+    <string name="third_party_mumu_desc">参考了结合尺寸与运动的边缘判定、书写期并发触点抑制及掌锚点与余波思路 · GPL-3.0</string>
+    <string name="third_party_mumu_url">https://github.com/notevenwronglx-maker/mumu-notes</string>
+    <string name="third_party_trazo_name">Trazo</string>
+    <string name="third_party_trazo_desc">参考了掌区附近静止新轨迹抑制、候选位移确认及抬掌残影衰减窗口思路</string>
+    <string name="third_party_trazo_url">https://github.com/Fergcl/Trazo</string>
+</resources>
