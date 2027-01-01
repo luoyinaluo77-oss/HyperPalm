@@ -1,4 +1,4 @@
-# 小米平板 8（yupei）触控栈逆向与底层排查笔记
+# 小米平板 8（yupei）触控栈逆向与底层排查文档
 
 > 适用范围：小米平板 8（`yupei` / `25097RP43C`，HyperOS 4 / Android 17），触控 IC 为 Novatek NT36532 TDDI，内核驱动为 `nt36532_touch.ko`。
 >
