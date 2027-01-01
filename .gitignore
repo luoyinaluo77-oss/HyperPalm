@@ -27,7 +27,8 @@ __pycache__/
 /.workbuddy/
 /.zigcache/
 /AGENTS.md
-/docs/
+/docs/*
+!/docs/REVERSE_ENGINEERING.md
 /占位功能风险清单.md
 /git备份-2026-12-15/
 /git澶囦唤-2026-12-15/

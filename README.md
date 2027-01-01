@@ -18,7 +18,7 @@
 
 1. 从 [Releases](https://github.com/luoyinaluo77-oss/HyperPalm/releases) 下载 `HyperPalm-*.zip`。
 2. 在 KernelSU 或 SukiSU 中刷入模块并重启，模块将自动安装 **HyperPalm**。
-3. 打开 HyperPalm中的过滤服务，在「作用域」中将笔记、绘图类应用设为「完整规则模式」，或直接开启「全局生效」。
+3. 打开 HyperPalm 中的过滤服务，在「作用域」中将笔记、绘图类应用设为「完整规则模式」，或直接开启「全局生效」。
 
 ### 接地与防断触
 
@@ -44,6 +44,7 @@ adb shell su -c "sh /data/adb/modules/hyperpad_touch/scripts/force_off.sh"
 完整工具链要求与打包流程见 [BUILDING.md](BUILDING.md)。
 
 - `algo/`：过滤规则状态机、守护进程 `palmd` 源码与离线回归基线。
+- `docs/`：小米平板 8 触控栈逆向结论、底层校验与排查笔记。
 - `hyperpad-touch-module/`：KernelSU 模块脚本与补丁配置。
 - `hyperpad-touch-app/`：Android 客户端源码（Jetpack Compose + Miuix）。
 
@@ -60,6 +61,15 @@ ZIG=<path-to-zig-0.13.0> node algo/build.js all
 1. **HAL 旁路**：运行时读取原厂 `/odm/lib64/libtouchreport_alg.so`，在本地生成补丁副本使原厂掌拒函数直接返回，经 `bind mount` 覆盖并重启 `touchfeature-service`，将笔尖、手指与手掌触点全部上报至 `/dev/input/event10`；开启「笔尖灵敏度增强」时叠加锁距补丁。
 2. **用户态过滤**：`palmd` 独占读取物理触控屏，按当前前台应用配置过滤手掌与指关节触点，经 `/dev/uinput` 注入虚拟触控屏，并透传电源与唤醒键。
 3. **作用域与守护**：后台脚本监听前台应用切换过滤模式；守护进程持续检测挂载与进程状态，连续异常时自动回退原厂触控。
+
+## 逆向与底层文档
+
+研发过程中整理的小米平板 8（`yupei` / NT36532）触控栈逆向结论与底层踩坑文档见 [docs/REVERSE_ENGINEERING.md](docs/REVERSE_ENGINEERING.md)，包含：
+
+- 触控栈分层、`event10` 数据特征、起笔锁距（`get_lock_dis`）与浮地断触（LGM）实测结论；
+- `libtouchreport_alg.so` / `libtouchreport_hal.so` 函数地址、结构体偏移与 `ITouchFeature` AIDL 协议附录；
+- `nt36532_touch.ko` 原始热图（40×60）与诊断驱动补丁说明；
+- NT36532 固件双头双 CRC 算法，以及 `vendor_dlkm` / `erofs` / AVB / `dm-verity` 分区刷写避坑记录。
 
 ## 致谢
 
